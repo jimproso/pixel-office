@@ -20,9 +20,9 @@
      read as noise at UI density; these sit in the calmer band that products
      like Linear/Radix use — recognizable color, no glare. */
   --cth-coral: #D96A62;       --cth-coral-light: #F3D3CD;
-  --cth-mint:  #5CA97A;       --cth-mint-light:  #D2E7DA;
-  --cth-sky:   #4F9FAF;       --cth-sky-light:   #CFE5E9;
-  --cth-lemon: #DCAB3C;       --cth-lemon-light: #F3E4BC;
+  --cth-mint:  #4F9A82;       --cth-mint-light:  #D5EAE2;
+  --cth-sky:   #4A8EBC;       --cth-sky-light:   #D5E8F4;
+  --cth-lemon: #3F86AD;       --cth-lemon-light: #D6EAF3;
   --cth-lilac: #9482D3;       --cth-lilac-light: #E0DAF2;
   --cth-peach: #D99168;       --cth-peach-light: #F3DACA;
 
@@ -171,7 +171,7 @@
   /* Accents — one step lighter/softer than the light set so they read on dark
      without fluorescing */
   --cth-coral: #E08C82;       --cth-mint:  #74C096;
-  --cth-sky:   #6FB3C4;       --cth-lemon: #CFAA57;
+  --cth-sky:   #79B5D6;       --cth-lemon: #6AA8C7;
   --cth-lilac: #A896E3;       --cth-peach: #DFA57F;
 
   /* Accent "-light" fills double as chip/selection backgrounds — deep muted
