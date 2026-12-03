@@ -31,7 +31,9 @@ jobs:
         run: npm run typecheck
 
       - name: Build Windows packages
-        run: npm run dist:win
+        # We publish the installer as a workflow artifact below, not as a GitHub Release.
+        # Disable electron-builder's automatic GitHub publishing/token lookup.
+        run: npm run dist:win -- --publish never
 
       - name: Upload Windows downloads
         uses: actions/upload-artifact@v4
