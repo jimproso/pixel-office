@@ -23,16 +23,16 @@ export const colors = {
   accent: {
     coral: 0xd96a62,
     coralLight: 0xf3d3cd,
-    mint: 0x4f9a82,
-    mintLight: 0xd5eae2,
-    sky: 0x4a8ebc,
-    skyLight: 0xd5e8f4,
-    lemon: 0x3f86ad,
-    lemonLight: 0xd6eaf3,
-    lilac: 0x9482d3,
+    mint: 0x3f927d,
+    mintLight: 0xd2e9e1,
+    sky: 0x397faf,
+    skyLight: 0xd4e5f0,
+    lemon: 0x327fa8,
+    lemonLight: 0xd4e7f0,
+    lilac: 0x8b7bc7,
     lilacLight: 0xe0daf2,
-    peach: 0xd99168,
-    peachLight: 0xf3daca
+    peach: 0xc9855f,
+    peachLight: 0xf1dccf
   },
   status: {
     idle: 0xa199ab,
@@ -43,12 +43,12 @@ export const colors = {
     ghost: 0xd9d3de
   },
   world: {
-    grassLight: 0xd4eab0,
-    grassDark: 0xb5d589,
-    woodLight: 0xe5c896,
-    woodDark: 0xc9a66b,
-    path: 0xe8d8b0,
-    wall: 0x8b6f47
+    grassLight: 0xddecc6,
+    grassDark: 0xbfdca0,
+    woodLight: 0xe7cfac,
+    woodDark: 0xc8a77a,
+    path: 0xf0e3c7,
+    wall: 0x9a8060
   }
 } as const;
 
