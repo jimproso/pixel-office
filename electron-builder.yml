@@ -1,5 +1,5 @@
 appId: in.munderdiffl.app
-productName: Munder Difflin
+productName: Pixel Office
 copyright: Copyright © 2026 Chaitanya Giri
 
 # Notarize + staple after signing, but only when APPLE_* creds are in the env.
@@ -124,11 +124,11 @@ nsis:
   oneClick: false
   perMachine: false
   allowToChangeInstallationDirectory: true
-  artifactName: Munder-Difflin-${version}-win-x64-setup.exe
-  shortcutName: Munder Difflin
+  artifactName: Pixel-Office-${version}-win-x64-setup.exe
+  shortcutName: Pixel Office
 
 portable:
-  artifactName: Munder-Difflin-${version}-win-x64-portable.exe
+  artifactName: Pixel-Office-${version}-win-x64-portable.exe
 
 # ---- Linux ----
 linux:
